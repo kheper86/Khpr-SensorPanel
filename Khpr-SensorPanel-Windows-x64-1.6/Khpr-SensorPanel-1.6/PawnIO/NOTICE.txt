@@ -1,0 +1,11 @@
+PawnIO 2.2.0.0
+Installateur fourni par l’utilisateur, conservé sans modification.
+Signature Windows vérifiée au moment de la préparation
+Éditeur : namazso.eu
+SHA-256 : 1F519A22E47187F70A1379A48CA604981C4FCF694F4E65B734AAA74A9FBA3032
+
+Site officiel https://pawnio.eu/
+Publications https://github.com/namazso/PawnIO.Setup
+Code source et licence https://github.com/namazso/PawnIO
+
+L’installation du pilote est facultative et demande l’accord de l’utilisateur.
